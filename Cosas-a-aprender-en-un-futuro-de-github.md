@@ -1,0 +1,1 @@
+No se si haremos otra practica de github, supongo que si pero aun asi no creo que use esta app en mucho tiempo por no decir nunca, asiq tampoco tengo tanto interes en aprender a usarla tanto como otras personas como david que van a estudiar carreras de informatica.
